@@ -81,3 +81,6 @@ The SVM model achieved **high accuracy** on the test set, demonstrating its effe
 
 **Krish Naik**
 [Linkedin](https://www.linkedin.com/in/krish-naik-6900ab204/) • [GitHub](https://github.com/Krissh2609)
+
+**Manas Mathur**
+[Linkedin](https://www.linkedin.com/in/manas-mathur-007b81293/) • [GitHub](https://github.com/MathurManas)
